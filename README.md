@@ -5,7 +5,7 @@
 ## 🌟 My GitHub
 
 <p align="center">
-  <img alt="3D contribution calendar" src="https://raw.githubusercontent.com/22ABLE22/22ABLE22/main/assets/profile-season-dual.svg?v=202612241034" width="100%">
+  <img alt="3D contribution calendar" src="https://cdn.jsdelivr.net/gh/22ABLE22/22ABLE22@main/assets/profile-season-dual.svg?v=202612241034" width="100%">
 </p>
 
 ## 💬 About Me
@@ -29,9 +29,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/22ABLE22/22ABLE22/main/assets/github-contribution-grid-snake-dark.svg?v=202612250705">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/22ABLE22/22ABLE22/main/assets/github-contribution-grid-snake.svg?v=202612250705">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/22ABLE22/22ABLE22/main/assets/github-contribution-grid-snake.svg?v=202612250705" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/22ABLE22/22ABLE22@main/assets/github-contribution-grid-snake-dark.svg?v=202612250705">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/22ABLE22/22ABLE22@main/assets/github-contribution-grid-snake.svg?v=202612250705">
+    <img alt="github contribution grid snake animation" src="https://cdn.jsdelivr.net/gh/22ABLE22/22ABLE22@main/assets/github-contribution-grid-snake.svg?v=202612250705" width="100%">
   </picture>
 </p>
 
