@@ -29,9 +29,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/22ABLE22/22ABLE22@main/assets/github-contribution-grid-snake-dark.svg?v=202612250705">
-    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/22ABLE22/22ABLE22@main/assets/github-contribution-grid-snake.svg?v=202612250705">
-    <img alt="github contribution grid snake animation" src="https://cdn.jsdelivr.net/gh/22ABLE22/22ABLE22@main/assets/github-contribution-grid-snake.svg?v=202612250705" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/22ABLE22/22ABLE22@main/assets/github-contribution-grid-snake-dark.svg?v=202612250720">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/22ABLE22/22ABLE22@main/assets/github-contribution-grid-snake.svg?v=202612250720">
+    <img alt="github contribution grid snake animation" src="https://cdn.jsdelivr.net/gh/22ABLE22/22ABLE22@main/assets/github-contribution-grid-snake.svg?v=202612250720" width="100%">
   </picture>
 </p>
 
